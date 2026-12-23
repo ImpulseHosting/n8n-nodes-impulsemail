@@ -1,0 +1,48 @@
+{
+  "name": "n8n-nodes-impulsemail",
+  "version": "1.0.0",
+  "description": "Official n8n community node for ImpulseMail — send transactional & broadcast emails, validate addresses, run Domain Shield & Deliverability Advisor checks, and manage suppressions.",
+  "keywords": [
+    "n8n-community-node-package",
+    "n8n",
+    "impulsemail",
+    "email",
+    "transactional-email",
+    "dmarc",
+    "deliverability"
+  ],
+  "license": "MIT",
+  "homepage": "https://docs.impulsemail.io/",
+  "author": {
+    "name": "Practical Objects, LLC dba Impulse Hosting",
+    "email": "support@impulsehosting.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ImpulseHosting/n8n-nodes-impulsemail.git"
+  },
+  "main": "dist/nodes/ImpulseMail/ImpulseMail.node.js",
+  "files": [
+    "dist/",
+    "README.md",
+    "LICENSE"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "credentials": [
+      "dist/credentials/ImpulseMailApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/ImpulseMail/ImpulseMail.node.js"
+    ]
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
